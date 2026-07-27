@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Motoyoshi Yotomo, Bachelor of Computer Science student.">
+  <title>Motoyoshi Yotomo | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="logo" href="#home" aria-label="Motoyoshi Yotomo home">MY<span>.</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+        <span class="sr-only">Open navigation menu</span>
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <button class="theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false">
+          <span aria-hidden="true">◐</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Computer Science Student</p>
+          <h1>Hi, I'm<br><span>Motoyoshi Yotomo.</span></h1>
+          <p class="hero-text">I create clear, responsive and accessible web experiences using core web technologies.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#skills">View my skills</a>
+            <button class="button secondary cv-button" type="button">Download CV</button>
+          </div>
+        </div>
+        <div class="hero-visual" aria-label="Motoyoshi Yotomo initials">
+          <div class="portrait-card"><span>MY</span></div>
+          <span class="orbit orbit-one" aria-hidden="true"></span>
+          <span class="orbit orbit-two" aria-hidden="true"></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container split-layout">
+        <div>
+          <p class="section-number">01 / About</p>
+          <h2>Learning, building,<br>and improving.</h2>
+        </div>
+        <div class="about-copy">
+          <p>I am Motoyoshi Yotomo, a Bachelor of Computer Science student with an interest in front-end web development.</p>
+          <p>My current focus is building strong foundations in HTML, CSS and JavaScript while creating websites that are usable across different devices.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tinted" id="education">
+      <div class="container">
+        <p class="section-number">02 / Education</p>
+        <h2>Academic background</h2>
+        <div class="education-grid">
+          <article class="education-card">
+            <span class="education-index">01</span>
+            <div>
+              <h3>CIMP</h3>
+              <p>Canadian International Matriculation Programme</p>
+            </div>
+          </article>
+          <article class="education-card">
+            <span class="education-index">02</span>
+            <div>
+              <h3>BCS</h3>
+              <p>Bachelor of Computer Science</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="container">
+        <p class="section-number">03 / Skills</p>
+        <div class="section-heading-row">
+          <h2>Core technologies</h2>
+          <p>Technologies I use to structure, style and add interaction to the web.</p>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card">
+            <div class="skill-heading"><h3>HTML</h3><span>01</span></div>
+            <p>Semantic and accessible page structure.</p>
+            <div class="skill-bar skill-html" role="img" aria-label="HTML skill level: developing"><span></span></div>
+          </article>
+          <article class="skill-card">
+            <div class="skill-heading"><h3>CSS</h3><span>02</span></div>
+            <p>Responsive layouts, visual styling and animation.</p>
+            <div class="skill-bar skill-css" role="img" aria-label="CSS skill level: developing"><span></span></div>
+          </article>
+          <article class="skill-card">
+            <div class="skill-heading"><h3>JavaScript</h3><span>03</span></div>
+            <p>Interactive behavior and dynamic interfaces.</p>
+            <div class="skill-bar skill-javascript" role="img" aria-label="JavaScript skill level: developing"><span></span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <p class="section-number">04 / Projects</p>
+        <h2>Selected projects</h2>
+        <div class="projects-grid" aria-label="Project list">
+          <!-- Add project cards here. This section is intentionally blank. -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-layout">
+      <div><p class="eyebrow">Let's build something thoughtful.</p><h2>Motoyoshi Yotomo</h2></div>
+      <a href="#home">Back to top ↑</a>
+    </div>
+    <div class="container footer-bottom"><p>© <span id="current-year"></span> Motoyoshi Yotomo</p><p>Built with HTML, CSS &amp; JavaScript</p></div>
+  </footer>
+</body>
+</html>
