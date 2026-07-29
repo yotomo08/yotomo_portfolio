@@ -3,133 +3,117 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portfolio of Motoyoshi Yotomo, Bachelor of Computer Science student.">
+  <meta name="description" content="The personal portfolio of computer science student Motoyoshi Yotomo.">
   <title>Motoyoshi Yotomo | Portfolio</title>
+  <!-- I load the group-wide theme before the page is painted to prevent flashing. -->
+  <script src="theme-init.js"></script>
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="print.css" media="print">
   <script src="script.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
+  <!-- Primary navigation -->
   <header class="site-header">
     <nav class="nav container" aria-label="Main navigation">
       <a class="logo" href="#home" aria-label="Motoyoshi Yotomo home">MY<span>.</span></a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
-        <span class="sr-only">Open navigation menu</span>
-        <span></span><span></span><span></span>
+        <span class="sr-only">Open navigation menu</span><span></span><span></span><span></span>
       </button>
       <div class="nav-links" id="nav-links">
-        <a href="#about">About</a>
-        <a href="#education">Education</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <button class="theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false">
-          <span aria-hidden="true">◐</span>
-        </button>
+        <a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+        <button class="theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false"><span aria-hidden="true">Theme</span></button>
       </div>
     </nav>
   </header>
 
   <main id="main-content">
+    <!-- Introduction -->
     <section class="hero" id="home">
       <div class="container hero-grid">
         <div class="hero-copy">
           <p class="eyebrow">Computer Science Student</p>
           <h1>Hi, I'm<br><span>Motoyoshi Yotomo.</span></h1>
-          <p class="hero-text">I create clear, responsive and accessible web experiences using core web technologies.</p>
-          <div class="hero-actions">
-            <a class="button primary" href="#skills">View my skills</a>
-            <button class="button secondary cv-button" type="button">Download CV</button>
-          </div>
+          <p class="hero-text">I combine computer science, web development and experience in the gaming community to pursue a career in game production and planning.</p>
+          <div class="hero-actions"><a class="button primary" href="#projects">View my work</a><button class="button secondary cv-button" type="button">Download CV</button></div>
         </div>
-        <div class="hero-visual" aria-label="Motoyoshi Yotomo initials">
-          <div class="portrait-card"><span>MY</span></div>
-          <span class="orbit orbit-one" aria-hidden="true"></span>
-          <span class="orbit orbit-two" aria-hidden="true"></span>
+        <div class="hero-visual" aria-label="Decorative card with Motoyoshi Yotomo's initials">
+          <div class="portrait-card"><span>MY</span></div><span class="orbit orbit-one" aria-hidden="true"></span><span class="orbit orbit-two" aria-hidden="true"></span>
         </div>
       </div>
     </section>
 
+    <!-- Personal profile and languages -->
     <section class="section" id="about">
       <div class="container split-layout">
-        <div>
-          <p class="section-number">01 / About</p>
-          <h2>Learning, building,<br>and improving.</h2>
-        </div>
+        <div><p class="section-number">01 / About</p><h2>Learning, building,<br>and improving.</h2></div>
         <div class="about-copy">
-          <p>I am Motoyoshi Yotomo, a Bachelor of Computer Science student with an interest in front-end web development.</p>
-          <p>My current focus is building strong foundations in HTML, CSS and JavaScript while creating websites that are usable across different devices.</p>
+          <p>I am Motoyoshi Yotomo, a Bachelor of Computer Science student interested in game development, game planning and front-end web development.</p>
+          <p>My background in the competitive gaming community gave me practical insight into games and the people who create them. I am now developing technical and creative skills that I can apply to future game projects.</p>
+          <div class="profile-facts" aria-label="Personal information">
+            <div><span>First language</span><strong>Japanese</strong></div>
+            <div><span>Second language</span><strong>English</strong></div>
+            <div><span>Career goal</span><strong>Game production &amp; planning</strong></div>
+          </div>
         </div>
       </div>
     </section>
 
+    <!-- Education journey -->
     <section class="section section-tinted" id="education">
       <div class="container">
-        <p class="section-number">02 / Education</p>
-        <h2>Academic background</h2>
+        <p class="section-number">02 / Education</p><h2>Academic journey</h2>
         <div class="education-grid">
-          <article class="education-card">
-            <span class="education-index">01</span>
-            <div>
-              <h3>CIMP</h3>
-              <p>Canadian International Matriculation Programme</p>
-            </div>
-          </article>
-          <article class="education-card">
-            <span class="education-index">02</span>
-            <div>
-              <h3>BCS</h3>
-              <p>Bachelor of Computer Science</p>
-            </div>
-          </article>
+          <article class="education-card"><span class="education-index">2019 / JAPAN</span><div><h3>Vantan</h3><p>Professional Training College</p><p class="education-detail">Enrolled to pursue a professional gaming career. Through exchanges with professional gamers and people in the games industry, I deepened my knowledge of games and competitive gaming.</p></div></article>
+          <article class="education-card"><span class="education-index">COMPLETED</span><div><h3>CIMP</h3><p>Canadian International Matriculation Programme</p><p class="education-detail">After my professional gaming path ended following the dissolution of my team, I entered CIMP two years after graduating and prepared for undergraduate study.</p></div></article>
+          <article class="education-card"><span class="education-index">IN PROGRESS</span><div><h3>BCS</h3><p>Bachelor of Computer Science</p><p class="education-detail">Developing skills in computing, programming and web technologies for future game projects.</p></div></article>
         </div>
       </div>
     </section>
 
+    <!-- CSS-only technical and creative skill indicators -->
     <section class="section" id="skills">
       <div class="container">
         <p class="section-number">03 / Skills</p>
-        <div class="section-heading-row">
-          <h2>Core technologies</h2>
-          <p>Technologies I use to structure, style and add interaction to the web.</p>
-        </div>
+        <div class="section-heading-row"><h2>Technical &amp; creative skills</h2><p>Tools I use to structure, style and add visual communication to digital projects.</p></div>
         <div class="skills-grid">
-          <article class="skill-card">
-            <div class="skill-heading"><h3>HTML</h3><span>01</span></div>
-            <p>Semantic and accessible page structure.</p>
-            <div class="skill-bar skill-html" role="img" aria-label="HTML skill level: developing"><span></span></div>
-          </article>
-          <article class="skill-card">
-            <div class="skill-heading"><h3>CSS</h3><span>02</span></div>
-            <p>Responsive layouts, visual styling and animation.</p>
-            <div class="skill-bar skill-css" role="img" aria-label="CSS skill level: developing"><span></span></div>
-          </article>
-          <article class="skill-card">
-            <div class="skill-heading"><h3>JavaScript</h3><span>03</span></div>
-            <p>Interactive behavior and dynamic interfaces.</p>
-            <div class="skill-bar skill-javascript" role="img" aria-label="JavaScript skill level: developing"><span></span></div>
-          </article>
+          <article class="skill-card"><div class="skill-heading"><h3>HTML</h3><span>01</span></div><p>Semantic and accessible page structure.</p><div class="skill-bar skill-html" role="img" aria-label="HTML skill level: developing"><span></span></div></article>
+          <article class="skill-card"><div class="skill-heading"><h3>CSS</h3><span>02</span></div><p>Responsive layouts, visual styling and animation.</p><div class="skill-bar skill-css" role="img" aria-label="CSS skill level: developing"><span></span></div></article>
+          <article class="skill-card"><div class="skill-heading"><h3>JavaScript</h3><span>03</span></div><p>Interactive behaviour and dynamic interfaces.</p><div class="skill-bar skill-javascript" role="img" aria-label="JavaScript skill level: developing"><span></span></div></article>
+          <article class="skill-card"><div class="skill-heading"><h3>Adobe Illustrator</h3><span>04</span></div><p>Vector graphics, layouts and visual assets.</p><div class="skill-bar skill-illustrator" role="img" aria-label="Adobe Illustrator skill level: developing"><span></span></div></article>
+          <article class="skill-card"><div class="skill-heading"><h3>Adobe Photoshop</h3><span>05</span></div><p>Image editing and digital visual production.</p><div class="skill-bar skill-photoshop" role="img" aria-label="Adobe Photoshop skill level: developing"><span></span></div></article>
         </div>
       </div>
     </section>
 
+    <!-- Project evidence -->
     <section class="section projects-section" id="projects">
       <div class="container">
         <p class="section-number">04 / Projects</p>
-        <h2>Selected projects</h2>
-        <div class="projects-grid" aria-label="Project list">
-          <!-- Add project cards here. This section is intentionally blank. -->
+        <div class="section-heading-row"><h2>Selected projects</h2><p>Current work demonstrating my progress in front-end development.</p></div>
+        <div class="projects-grid">
+          <article class="project-card"><div class="project-meta"><span>Group project</span><span>In development</span></div><h3>Interactive Multi-Page Web Application</h3><p>A Web Fundamentals group assignment developed with semantic HTML, external CSS and pure JavaScript. I am responsible for the registration and login simulation as well as the searchable and filterable catalogue.</p><ul class="tag-list" aria-label="Features developed"><li>Registration</li><li>Login</li><li>Catalogue</li><li>JavaScript</li></ul></article>
+          <article class="project-card"><div class="project-meta"><span>Individual project</span><span>2026</span></div><h3>Responsive Personal Portfolio</h3><p>This portfolio uses CSS Grid, Flexbox, custom properties, animation, persistent themes, accessible navigation and a dedicated printable CV layout.</p><ul class="tag-list" aria-label="Technologies used"><li>Responsive design</li><li>Accessibility</li><li>Print CSS</li></ul></article>
         </div>
+      </div>
+    </section>
+
+    <!-- Direct contact details -->
+    <section class="section contact-section" id="contact">
+      <div class="container contact-layout">
+        <div><p class="section-number">05 / Contact</p><h2>Let's create something<br>worth playing.</h2></div>
+        <address class="contact-details">
+          <a href="mailto:motoyosiyotomo@gmail.com"><span>Email</span><strong>motoyosiyotomo@gmail.com</strong></a>
+          <a href="tel:+60133973707"><span>Phone</span><strong>+60 13-397 3707</strong></a>
+        </address>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-layout">
-      <div><p class="eyebrow">Let's build something thoughtful.</p><h2>Motoyoshi Yotomo</h2></div>
-      <a href="#home">Back to top ↑</a>
-    </div>
-    <div class="container footer-bottom"><p>© <span id="current-year"></span> Motoyoshi Yotomo</p><p>Built with HTML, CSS &amp; JavaScript</p></div>
+    <div class="container footer-layout"><div><p class="eyebrow">Let's build something thoughtful.</p><h2>Motoyoshi Yotomo</h2></div><a href="#home">Back to top</a></div>
+    <div class="container footer-bottom"><p>&copy; <span id="current-year"></span> Motoyoshi Yotomo</p><p>Built with HTML, CSS &amp; JavaScript</p></div>
   </footer>
 </body>
 </html>

@@ -1,0 +1,16 @@
+/* My separate print layout turns the portfolio into a clean, downloadable CV. */
+@page { size: A4; margin: 15mm; }
+:root { --colour-bg: #fff; --colour-surface: #fff; --colour-text: #000; --colour-muted: #333; --colour-line: #aaa; }
+body { font-size: 10pt; line-height: 1.45; }
+.site-header, .hero-actions, .hero-visual, .site-footer { display: none !important; }
+.hero { min-height: auto; padding: 0 0 1.5rem; }
+.hero-grid, .split-layout, .section-heading-row { display: block; }
+h1 { font-size: 35pt; margin-bottom: .75rem; }
+h2 { font-size: 20pt; margin-bottom: 1rem; }
+.section { padding: 1.25rem 0; break-inside: avoid; }
+.education-grid, .skills-grid, .projects-grid, .profile-facts { display: grid; grid-template-columns: repeat(2, 1fr); gap: .75rem; }
+.skills-grid { grid-template-columns: repeat(3, 1fr); }
+.education-card, .skill-card, .project-card, .profile-facts div { min-height: 0; padding: 1rem; break-inside: avoid; box-shadow: none; }
+.project-card h3 { margin: 1.25rem 0 .5rem; }
+.contact-section { background: #fff; color: #000; }
+.orbit, .skill-bar { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
