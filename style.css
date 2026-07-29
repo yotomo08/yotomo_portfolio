@@ -3,8 +3,8 @@
   --colour-bg: #f3f0e9; --colour-surface: #fbfaf7; --colour-text: #151816;
   --colour-muted: #626760; --colour-accent: #d8ff3e; --colour-accent-strong: #a9ce00;
   --colour-line: #c9c9c1; --colour-feature: #142a22;
-  --font-body: Arial, Helvetica, sans-serif;
-  --font-display: "Trebuchet MS", Arial, sans-serif;
+  --font-body: "Segoe UI", Calibri, Arial, sans-serif;
+  --font-display: Georgia, "Times New Roman", serif;
   --space-xs: .5rem; --space-sm: 1rem; --space-md: 1.5rem; --space-lg: 2.5rem; --space-xl: 5rem; --space-section: 8rem;
   --container: 73.75rem; --radius: 1.5rem; --transition: 220ms ease;
   --shadow: 0 1.5rem 3.75rem rgba(20, 42, 34, .12);
