@@ -60,6 +60,8 @@ h3 { font-size: 1.4rem; letter-spacing: -.025em; }
 .portrait-card { position: relative; z-index: 2; width: min(22.5rem, 80vw); aspect-ratio: .78; display: grid; place-items: center; background: var(--colour-feature); border-radius: 11.25rem 11.25rem 2rem 2rem; box-shadow: var(--shadow); transform: rotate(3deg); }
 .portrait-card::after { content: ""; position: absolute; inset: 1.125rem; border: 1px solid color-mix(in srgb, var(--colour-accent) 45%, transparent); border-radius: inherit; }
 .portrait-card span { color: var(--colour-accent); font: 700 clamp(4rem, 10vw, 7rem) var(--font-display); letter-spacing: -.09em; }
+/* Dark theme flips the card to lime, so the monogram flips to the dark feature green — otherwise it is lime on lime. */
+[data-theme="dark"] .portrait-card span { color: #142a22; }
 .orbit { position: absolute; border: 1px solid var(--colour-line); border-radius: 50%; animation: drift 7s ease-in-out infinite; }
 .orbit-one { width: 27.5rem; height: 27.5rem; }
 .orbit-two { width: 32.5rem; height: 15.625rem; transform: rotate(-22deg); animation-delay: -3s; }
