@@ -80,7 +80,8 @@ h3 { font-size: 1.4rem; letter-spacing: -.025em; }
 .profile-facts span, .contact-details span { display: block; color: var(--colour-muted); font-size: .72rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
 .profile-facts strong { display: block; margin-top: .35rem; color: var(--colour-text); font-size: .9rem; }
 .education-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.375rem; }
-.education-card { min-height: 17rem; display: flex; flex-direction: column; justify-content: space-between; padding: 2.125rem; border: 1px solid var(--colour-line); border-radius: var(--radius); background: var(--colour-bg); transition: transform var(--transition), box-shadow var(--transition); }
+/* Grid stretches the cards to equal height; space-between pushed the short card's title down, so content anchors to the top instead. */
+.education-card { min-height: 17rem; display: flex; flex-direction: column; justify-content: flex-start; padding: 2.125rem; border: 1px solid var(--colour-line); border-radius: var(--radius); background: var(--colour-bg); transition: transform var(--transition), box-shadow var(--transition); }
 .education-card:hover { transform: translateY(-6px); box-shadow: var(--shadow); }
 .education-index, .project-meta { color: var(--colour-muted); font-size: .75rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
 .education-card h3 { margin: 1.5rem 0 .625rem; font-size: 2rem; }
