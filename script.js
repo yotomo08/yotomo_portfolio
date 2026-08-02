@@ -3,6 +3,7 @@ const root = document.documentElement;
 const themeButton = document.querySelector('.theme-toggle');
 const menuButton = document.querySelector('.menu-toggle');
 const navigation = document.querySelector('.nav-links');
+const cvButton = document.querySelector('.cv-button');
 
 /* Keep the theme button accessible and use the same storage key across the group site. */
 function updateThemeButton(darkModeEnabled) {
@@ -36,4 +37,6 @@ document.addEventListener('keydown', (event) => {
   if (event.key === 'Escape' && navigation.classList.contains('open')) { closeMenu(); menuButton.focus(); }
 });
 
+/* The CV button uses my dedicated print stylesheet and allows Save as PDF. */
+cvButton.addEventListener('click', () => window.print());
 document.querySelector('#current-year').textContent = new Date().getFullYear();
