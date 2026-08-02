@@ -37,7 +37,10 @@ button { font: inherit; }
 .nav-links { display: flex; align-items: center; gap: 1.875rem; }
 .nav-links a { color: var(--colour-muted); font-weight: 600; transition: color var(--transition); }
 .nav-links a:hover { color: var(--colour-text); }
-.theme-toggle { min-width: 4.4rem; height: 2.625rem; padding-inline: .75rem; border: 1px solid var(--colour-line); border-radius: 100px; background: var(--colour-surface); color: var(--colour-text); cursor: pointer; font-size: .72rem; font-weight: 700; text-transform: uppercase; }
+.theme-toggle { width: 2.625rem; height: 2.625rem; border: 1px solid var(--colour-line); border-radius: 50%; background: var(--colour-surface); color: var(--colour-text); cursor: pointer; font-size: 1.05rem; line-height: 1; display: inline-grid; place-items: center; }
+/* Only the OTHER theme's half-circle shows, so pressing the button swaps the dark/light halves (same pattern as my teammate's portfolio toggle). */
+[data-theme="light"] .icon-light { display: none; }
+[data-theme="dark"] .icon-dark { display: none; }
 .menu-toggle { display: none; border: 0; background: transparent; cursor: pointer; }
 .menu-toggle > span:not(.sr-only) { display: block; width: 1.5rem; height: 2px; margin: 5px; background: var(--colour-text); }
 
